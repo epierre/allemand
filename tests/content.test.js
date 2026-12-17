@@ -658,3 +658,160 @@ test("actual content/curriculum.json and content/diagnostic.json pass schema and
   assert.deepEqual(scored.writingScore, { checked: 4, total: 4 });
   assert.equal(scored.missedEntries.length, 0);
 });
+
+test("actual content/module-01.json passes schema and Spec Section 7 pedagogical checks", async () => {
+  const curriculum = JSON.parse(await readFile(new URL("../content/curriculum.json", import.meta.url), "utf8"));
+  const diagnostic = JSON.parse(await readFile(new URL("../content/diagnostic.json", import.meta.url), "utf8"));
+  const rawModule01 = await readFile(new URL("../content/module-01.json", import.meta.url), "utf8");
+  const module01 = JSON.parse(rawModule01);
+
+  assert.equal(/[ßẞ]/u.test(rawModule01), false, "content/module-01.json must contain zero ß/ẞ");
+
+  const validation = validateContentBundle({ curriculum, diagnostic, modules: [module01] });
+  assert.deepEqual(validation, { ok: true, errors: [] });
+
+  assert.equal(module01.id, "module-01");
+  assert.ok(module01.title.trim().length > 0);
+  assert.deepEqual(
+    module01.lessons.map((l) => l.id),
+    ["m1-l1", "m1-l2", "m1-l3", "m1-l4", "m1-l5"]
+  );
+  assert.deepEqual(
+    module01.lessons.map((l) => l.title),
+    curriculum.modules[0].lessons.map((l) => l.title)
+  );
+
+  const expectedCounts = {
+    "m1-l1": { quickCheck: 2, activeDrill: 5, microTransfer: 2 },
+    "m1-l2": { quickCheck: 3, activeDrill: 5, microTransfer: 2 },
+    "m1-l3": { quickCheck: 3, activeDrill: 5, microTransfer: 2 },
+    "m1-l4": { quickCheck: 3, activeDrill: 5, microTransfer: 2 },
+    "m1-l5": { quickCheck: 2, activeDrill: 5, microTransfer: 1 }
+  };
+
+  const expectedSkillTags = {
+    "m1-l1": "verb-position-2",
+    "m1-l2": "present-tense-separable",
+    "m1-l3": "questions-negation",
+    "m1-l4": "modal-verbs"
+  };
+
+  const m1GrammarTags = new Set([
+    "verb-position-2",
+    "present-tense-separable",
+    "questions-negation",
+    "modal-verbs"
+  ]);
+
+  const capitalizedLeakRegex = /^(Ich|Wir|Du|Er|Es|Man|Ihr|Am|Im|Um|Heute|Morgen|Wann|Wo|Wie|Warum|Was|Wer|Darf|Kann|Muss|Will|Möchte|Fährt|Wohnt|Kommt|Kauft|Meldet|Bringt|Arbeitet|Haben|Sind|Trinke|Fahre|Gehe|Mache)\b/;
+
+  for (const lesson of module01.lessons) {
+    const counts = expectedCounts[lesson.id];
+    assert.equal(lesson.quickCheck.length, counts.quickCheck, `${lesson.id} quickCheck count`);
+    assert.equal(lesson.activeDrill.length, counts.activeDrill, `${lesson.id} activeDrill count`);
+    assert.equal(lesson.microTransfer.length, counts.microTransfer, `${lesson.id} microTransfer count`);
+
+    // Theory checks
+    const summaryWords = countWords(lesson.theory.summary);
+    assert.ok(summaryWords > 0 && summaryWords <= 120, `${lesson.id} theory summary words: ${summaryWords}`);
+    assert.ok(
+      lesson.theory.examples.length >= 2 && lesson.theory.examples.length <= 3,
+      `${lesson.id} theory examples count`
+    );
+    for (const ex of lesson.theory.examples) {
+      assert.ok(ex.de.trim().length > 0, `${lesson.id} example missing de`);
+      assert.ok(ex.en.trim().length > 0, `${lesson.id} example missing en`);
+      assert.ok(typeof ex.highlight === "string" && ex.highlight.trim().length > 0, `${lesson.id} example missing highlight`);
+    }
+    assert.ok(lesson.theory.examTrap.trim().length > 0, `${lesson.id} missing examTrap`);
+
+    const allItems = [...lesson.quickCheck, ...lesson.activeDrill, ...lesson.microTransfer];
+    if (expectedSkillTags[lesson.id]) {
+      for (const item of allItems) {
+        assert.equal(item.skillTag, expectedSkillTags[lesson.id], `${item.id} skillTag`);
+      }
+    }
+
+    // Check auto-graded items self-grade cleanly
+    for (const item of allItems) {
+      assert.ok(item.id.startsWith(`${lesson.id}-`), `${item.id} should be prefixed with ${lesson.id}-`);
+      if (item.type === "multiple-choice") {
+        assert.equal(gradeItem(item, item.correctIndex).correct, true, `${item.id} correctIndex failed gradeItem`);
+      } else if (item.type === "true-false") {
+        assert.equal(gradeItem(item, item.correct).correct, true, `${item.id} correct failed gradeItem`);
+      } else if (item.type === "fill-blank") {
+        for (const ans of item.acceptedAnswers) {
+          assert.equal(gradeItem(item, ans).correct, true, `${item.id} acceptedAnswer '${ans}' failed gradeItem`);
+        }
+      } else if (item.type === "word-order") {
+        for (const order of item.acceptedOrders) {
+          assert.equal(gradeItem(item, order).correct, true, `${item.id} acceptedOrder failed gradeItem`);
+
+          // Also verify index-based submission matching exerciseRenderer behavior
+          const remaining = item.tokens.map((token, idx) => ({ token, idx }));
+          const indexOrder = order.map((targetToken) => {
+            const pos = remaining.findIndex((entry) => entry.token === targetToken);
+            assert.notEqual(pos, -1, `${item.id} token '${targetToken}' missing from tokens`);
+            return remaining.splice(pos, 1)[0].idx;
+          });
+          assert.equal(gradeItem(item, indexOrder).correct, true, `${item.id} indexOrder failed gradeItem`);
+        }
+        for (const token of item.tokens) {
+          assert.equal(capitalizedLeakRegex.test(token), false, `Capitalization leak in ${item.id}: ${token}`);
+        }
+      }
+    }
+  }
+
+  // L1 specifics: word-order and fill-blank in activeDrill
+  const l1 = module01.lessons[0];
+  assert.ok(l1.activeDrill.some((i) => i.type === "word-order" && Boolean(i.cue)), "m1-l1 needs word-order with cue");
+  assert.ok(l1.activeDrill.some((i) => i.type === "fill-blank" && i.mode === "bank"), "m1-l1 needs fill-blank bank");
+  assert.ok(l1.activeDrill.some((i) => i.type === "fill-blank" && i.mode === "type"), "m1-l1 needs fill-blank type");
+
+  // L3 specifics: polite Sie capitalization enforcement
+  const l3 = module01.lessons[2];
+  const l3Items = [...l3.quickCheck, ...l3.activeDrill, ...l3.microTransfer];
+  const sieCaseItem = l3Items.find(
+    (i) => i.type === "fill-blank" && i.caseSensitive === true && i.acceptedAnswers.includes("Sie")
+  );
+  assert.ok(sieCaseItem, "m1-l3 must include a caseSensitive: true item testing polite Sie");
+  assert.equal(gradeItem(sieCaseItem, "sie").correct, false, "m1-l3 polite Sie item must reject lowercase 'sie'");
+
+  // L5 specifics: recap + 2 grammar QC + 2 grammar AD + 3 reading AD + 1 writing-rubric MT
+  const l5 = module01.lessons[4];
+  assert.ok(Array.isArray(l5.passages) && l5.passages.length >= 1, "m1-l5 must include at least 1 passage");
+  const l5PassageIds = new Set(l5.passages.map((p) => p.id));
+
+  for (const qc of l5.quickCheck) {
+    assert.ok(m1GrammarTags.has(qc.skillTag), `m1-l5 quickCheck ${qc.id} must use Module 1 grammar skillTag`);
+  }
+
+  const l5GrammarDrills = l5.activeDrill.filter((i) => m1GrammarTags.has(i.skillTag));
+  const l5ReadingDrills = l5.activeDrill.filter((i) => i.skillTag === "swiss-reading-a1");
+  assert.equal(l5GrammarDrills.length, 2, "m1-l5 activeDrill must have 2 mixed grammar items");
+  assert.equal(l5ReadingDrills.length, 3, "m1-l5 activeDrill must have 3 swiss-reading-a1 items");
+  for (const rItem of l5ReadingDrills) {
+    assert.ok(l5PassageIds.has(rItem.passageId), `${rItem.id} must reference a passage in m1-l5`);
+    assert.equal(typeof rItem.hintEn, "string");
+    assert.ok(rItem.hintEn.trim().length > 0, `${rItem.id} must include hintEn`);
+  }
+
+  const l5Writing = l5.microTransfer[0];
+  assert.equal(l5Writing.type, "writing-rubric");
+  assert.equal(l5Writing.skillTag, "writing-message");
+  assert.equal(l5Writing.paperTip, true);
+  assert.deepEqual(l5Writing.targetWords, { min: 30, max: 40 });
+  assert.ok(l5Writing.scenarioHintEn.trim().length > 0);
+  assert.equal(l5Writing.bulletPoints.length, 3);
+  assert.equal(l5Writing.bulletHintsEn.length, 3);
+  assert.deepEqual(
+    l5Writing.checklist.map((c) => c.id),
+    ["bullets", "greeting", "verbPos", "spelling"]
+  );
+  const l5ModelWords = countWords(l5Writing.modelAnswer);
+  assert.ok(
+    l5ModelWords >= 30 && l5ModelWords <= 40,
+    `m1-l5 modelAnswer must be 30–40 words, got ${l5ModelWords}`
+  );
+});

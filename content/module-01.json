@@ -1,0 +1,719 @@
+{
+  "id": "module-01",
+  "title": "Module 1 — Sentence Skeleton (A1 Repair)",
+  "lessons": [
+    {
+      "id": "m1-l1",
+      "title": "Verb in Position 2 (Verbzweitstellung)",
+      "theory": {
+        "title": "The Golden Rule: Conjugated Verb in Position 2",
+        "summary": "In every normal German statement, the conjugated verb sits strictly in Position 2 — not the second word, the second idea slot. When you start with the subject (Ich fahre...), the verb comes next. When you start with a time or place expression (Am Montag..., In Zollikon...) to sound natural or emphasize when/where, that whole phrase fills Position 1. The conjugated verb stays glued to Position 2, and the subject slides directly behind it into Position 3.",
+        "examples": [
+          {
+            "de": "Ich fahre am Montag mit dem Velo nach Zürich.",
+            "en": "I ride my bike to Zurich on Monday.",
+            "highlight": "fahre"
+          },
+          {
+            "de": "Am Montag fahre ich mit dem Velo nach Zürich.",
+            "en": "On Monday I ride my bike to Zurich.",
+            "highlight": "fahre ich"
+          },
+          {
+            "de": "Im Quartier Zollikerberg leert man das Altglas am Dienstag.",
+            "en": "In the Zollikerberg neighbourhood, glass recycling is collected on Tuesday.",
+            "highlight": "leert man"
+          }
+        ],
+        "examTrap": "English speakers often write 'Am Montag ich fahre...' — putting two ideas before the verb! Always check: only one slot stands before the conjugated verb, and if Position 1 is not the subject, the subject moves directly after the verb."
+      },
+      "quickCheck": [
+        {
+          "id": "m1-l1-qc1",
+          "type": "multiple-choice",
+          "skillTag": "verb-position-2",
+          "prompt": "Which sentence correctly keeps the conjugated verb in Position 2?",
+          "choices": [
+            "Am Dienstag ich bringe das Papier an die Strasse.",
+            "Am Dienstag bringe ich das Papier an die Strasse.",
+            "Ich am Dienstag bringe das Papier an die Strasse."
+          ],
+          "correctIndex": 1,
+          "explanation": "When 'Am Dienstag' occupies Position 1, the verb 'bringe' stays in Position 2 and the subject 'ich' moves to Position 3."
+        },
+        {
+          "id": "m1-l1-qc2",
+          "type": "true-false",
+          "skillTag": "verb-position-2",
+          "prompt": "In the sentence 'Heute arbeitet meine Nachbarin im Spital Zollikerberg', the verb is in the correct Position 2.",
+          "correct": true,
+          "explanation": "'Heute' fills Position 1, the conjugated verb 'arbeitet' stands in Position 2, and the subject 'meine Nachbarin' follows in Position 3."
+        }
+      ],
+      "activeDrill": [
+        {
+          "id": "m1-l1-ad1",
+          "type": "word-order",
+          "skillTag": "verb-position-2",
+          "prompt": "Build a correct statement starting with the time phrase.",
+          "cue": "Start with 'Morgen'",
+          "tokens": ["ich", "morgen", "nach Zürich", "fahre"],
+          "acceptedOrders": [["morgen", "fahre", "ich", "nach Zürich"]],
+          "explanation": "'Morgen' takes Position 1, so 'fahre' stays in Position 2 and 'ich' moves right behind it."
+        },
+        {
+          "id": "m1-l1-ad2",
+          "type": "fill-blank",
+          "skillTag": "verb-position-2",
+          "prompt": "Complete the sentence by choosing the right word order after 'Am Donnerstag'.",
+          "sentenceTemplate": "Am Donnerstag ___ das Altpapier.",
+          "mode": "bank",
+          "bank": [
+            "sammelt man",
+            "man sammelt",
+            "das man sammelt"
+          ],
+          "acceptedAnswers": ["sammelt man"],
+          "explanation": "'Am Donnerstag' is Position 1, so the conjugated verb 'sammelt' must come next before the subject 'man'."
+        },
+        {
+          "id": "m1-l1-ad3",
+          "type": "word-order",
+          "skillTag": "verb-position-2",
+          "prompt": "Put the words in order to tell your neighbour when you have an appointment.",
+          "cue": "Start with 'Am Freitag'",
+          "tokens": ["am Freitag", "ich", "einen Termin", "habe"],
+          "acceptedOrders": [["am Freitag", "habe", "ich", "einen Termin"]],
+          "explanation": "After 'Am Freitag' in Position 1, the verb 'habe' holds Position 2, followed by 'ich' and 'einen Termin'."
+        },
+        {
+          "id": "m1-l1-ad4",
+          "type": "fill-blank",
+          "skillTag": "verb-position-2",
+          "prompt": "Type the missing conjugated verb ('wohnen') in Position 2.",
+          "sentenceTemplate": "Seit Mai ___ wir an der Seestrasse in Zollikon.",
+          "mode": "type",
+          "acceptedAnswers": ["wohnen"],
+          "explanation": "'Seit Mai' fills Position 1, and 'wir' takes the verb form 'wohnen' in Position 2."
+        },
+        {
+          "id": "m1-l1-ad5",
+          "type": "word-order",
+          "skillTag": "verb-position-2",
+          "prompt": "Arrange the sentence with the place phrase in Position 1.",
+          "cue": "Start with 'Bei der Migros'",
+          "tokens": ["kaufen", "Gemüse", "wir", "bei der Migros"],
+          "acceptedOrders": [["bei der Migros", "kaufen", "wir", "Gemüse"]],
+          "explanation": "'Bei der Migros' is one place phrase in Position 1, so the verb 'kaufen' stays in Position 2 before 'wir'."
+        }
+      ],
+      "microTransfer": [
+        {
+          "id": "m1-l1-mt1",
+          "type": "fill-blank",
+          "skillTag": "verb-position-2",
+          "prompt": "You are texting a colleague about your morning train. Type the conjugated verb ('nehmen') in Position 2.",
+          "sentenceTemplate": "Heute Morgen ___ ich die S16 um 07:42 Uhr.",
+          "mode": "type",
+          "acceptedAnswers": ["nehme"],
+          "explanation": "'Heute Morgen' is Position 1, so 'ich nehme' inverts to 'nehme ich' with the verb in Position 2."
+        },
+        {
+          "id": "m1-l1-mt2",
+          "type": "word-order",
+          "skillTag": "verb-position-2",
+          "prompt": "Write a short reply to the Hausverwaltung saying when you are at home.",
+          "cue": "Start with 'Am Mittwoch'",
+          "tokens": ["zu Hause", "ich", "am Mittwoch", "bin"],
+          "acceptedOrders": [["am Mittwoch", "bin", "ich", "zu Hause"]],
+          "explanation": "Starting with 'Am Mittwoch' is natural in a Swiss email or SMS — just keep 'bin' in Position 2 right before 'ich'."
+        }
+      ]
+    },
+    {
+      "id": "m1-l2",
+      "title": "Present Tense & Separable Verbs",
+      "theory": {
+        "title": "Present Endings, Stem Changes & Separable Prefixes",
+        "summary": "Regular present-tense verbs drop '-en' and add: ich -e, du -st, er/sie/es -t, wir/sie/Sie -en, ihr -t. Watch essential irregulars: sein (ich bin, du bist, er ist, wir sind), haben (du hast, er hat), and stem-vowel changers in du and er/sie/es: fahren → du fährst / er fährt, sprechen → du sprichst / er spricht, lesen → du liest / er liest, nehmen → du nimmst / er nimmt. Separable verbs (anmelden, abfahren, einkaufen, mitbringen) split in main clauses: the conjugated stem sits in Position 2 and the prefix lands at the very end.",
+        "examples": [
+          {
+            "de": "Die S16 fährt um 08:12 Uhr in Zollikon ab.",
+            "en": "The S16 departs in Zollikon at 08:12.",
+            "highlight": "fährt ... ab"
+          },
+          {
+            "de": "Du nimmst deinen Pass mit und meldest dich am Schalter an.",
+            "en": "You bring your passport along and register at the counter.",
+            "highlight": "nimmst ... mit / meldest ... an"
+          },
+          {
+            "de": "Er spricht sehr gut Deutsch und liest die Hausordnung.",
+            "en": "He speaks German very well and reads the house rules.",
+            "highlight": "spricht / liest"
+          }
+        ],
+        "examTrap": "Never leave a separable prefix glued to the verb in a main clause ('Ich anmelde mich') and don't drop the prefix at the end! Also remember stem changes only happen for du and er/sie/es, never for ich or wir."
+      },
+      "quickCheck": [
+        {
+          "id": "m1-l2-qc1",
+          "type": "multiple-choice",
+          "skillTag": "present-tense-separable",
+          "prompt": "Which sentence correctly uses the stem-changing verb 'nehmen'?",
+          "choices": [
+            "Er nehmt heute das Velo.",
+            "Er nimmt heute das Velo.",
+            "Wir nimmt heute das Velo."
+          ],
+          "correctIndex": 1,
+          "explanation": "'nehmen' changes its stem vowel e → i (with double m) for du and er/sie/es: 'er nimmt' (while 'wir nehmen' keeps the infinitive stem)."
+        },
+        {
+          "id": "m1-l2-qc2",
+          "type": "true-false",
+          "skillTag": "present-tense-separable",
+          "prompt": "The sentence 'Wir einkaufen am Samstag im Dorf' uses the separable verb 'einkaufen' correctly.",
+          "correct": false,
+          "explanation": "'einkaufen' is separable: the prefix 'ein' must move to the very end ('Wir kaufen am Samstag im Dorf ein')."
+        },
+        {
+          "id": "m1-l2-qc3",
+          "type": "multiple-choice",
+          "skillTag": "present-tense-separable",
+          "prompt": "Choose the correct present-tense form of 'lesen' for 'du'.",
+          "choices": [
+            "Du lest den Brief von der Gemeinde.",
+            "Du liest den Brief von der Gemeinde.",
+            "Du lesst den Brief von der Gemeinde."
+          ],
+          "correctIndex": 1,
+          "explanation": "'lesen' changes e → ie in du/er/sie/es, and because the stem ends in -s, 'du' takes just '-t': 'du liest'."
+        }
+      ],
+      "activeDrill": [
+        {
+          "id": "m1-l2-ad1",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Choose the correct form of 'sprechen' for 'er'.",
+          "sentenceTemplate": "Mein Nachbar ___ am Telefon mit dem Hauswart.",
+          "mode": "bank",
+          "bank": ["sprecht", "spricht", "spreche"],
+          "acceptedAnswers": ["spricht"],
+          "explanation": "'sprechen' shifts e → i for er/sie/es: 'mein Nachbar spricht'."
+        },
+        {
+          "id": "m1-l2-ad2",
+          "type": "word-order",
+          "skillTag": "present-tense-separable",
+          "prompt": "Build a sentence using the separable verb 'einkaufen' (to go grocery shopping).",
+          "cue": "Start with 'Am Samstag'",
+          "tokens": ["wir", "ein", "am Samstag", "kaufen", "im Coop"],
+          "acceptedOrders": [["am Samstag", "kaufen", "wir", "im Coop", "ein"]],
+          "explanation": "'Am Samstag' is Position 1, the stem 'kaufen' takes Position 2, 'wir' follows, and the prefix 'ein' goes to the very end."
+        },
+        {
+          "id": "m1-l2-ad3",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Type the missing separated prefix of 'anmelden' (to register) at the end of the sentence.",
+          "sentenceTemplate": "Nach dem Zügeltermin melden Sie sich bei der Einwohnerkontrolle ___.",
+          "mode": "type",
+          "acceptedAnswers": ["an"],
+          "explanation": "'anmelden' is separable: 'melden' stands in Position 2 and the prefix 'an' goes to the end."
+        },
+        {
+          "id": "m1-l2-ad4",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Choose the correct form of 'haben' or 'sein' for this Zollikon note.",
+          "sentenceTemplate": "Mein Sohn ___ heute leider Fieber und bleibt zu Hause.",
+          "mode": "bank",
+          "bank": ["hat", "ist", "habt", "haben"],
+          "acceptedAnswers": ["hat"],
+          "explanation": "For 'mein Sohn' (er), 'haben' becomes 'hat' (in German you 'have' a fever: 'Fieber haben')."
+        },
+        {
+          "id": "m1-l2-ad5",
+          "type": "word-order",
+          "skillTag": "present-tense-separable",
+          "prompt": "Order the sentence with the separable verb 'mitbringen' (to bring along).",
+          "cue": "Start with 'Sie' (polite)",
+          "tokens": ["mit", "Sie", "den Mietvertrag", "bringen"],
+          "acceptedOrders": [["Sie", "bringen", "den Mietvertrag", "mit"]],
+          "explanation": "With 'Sie' in Position 1, the stem 'bringen' stays in Position 2 and the separable prefix 'mit' closes the sentence."
+        }
+      ],
+      "microTransfer": [
+        {
+          "id": "m1-l2-mt1",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Text a friend about the train from Zollikon. Type the present-tense stem of 'abfahren' for 'der Zug' (prefix 'ab' is at the end).",
+          "sentenceTemplate": "Der Zug ___ in fünf Minuten von Gleis 2 ab.",
+          "mode": "type",
+          "acceptedAnswers": ["fährt"],
+          "explanation": "'Der Zug' (er) triggers the stem change a → ä: 'fährt ... ab'."
+        },
+        {
+          "id": "m1-l2-mt2",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Complete a short message to Schule Zollikon with the stem of 'mitbringen' (prefix 'mit' is at the end).",
+          "sentenceTemplate": "Unsere Tochter ___ morgen ihre Turnkleider mit.",
+          "mode": "type",
+          "acceptedAnswers": ["bringt"],
+          "explanation": "'Unsere Tochter' (sie singular) takes the '-t' ending: 'bringt ... mit'."
+        }
+      ]
+    },
+    {
+      "id": "m1-l3",
+      "title": "Questions, Sie vs. du & nicht vs. kein",
+      "theory": {
+        "title": "Questions, Polite Sie vs. du & nicht vs. kein",
+        "summary": "W-questions put the question word in Position 1 and the conjugated verb in Position 2 (Wann fährt der Bus?). Yes/No questions put the conjugated verb directly in Position 1 (Wohnen Sie in Zollikon?). In Switzerland, always use polite Sie (always capitalized, verb takes -en) with authorities, teachers, doctors, and adult strangers; save du (-st) for friends, family, and children. For negation: use kein/keine before nouns (keine Zeit, kein Velo), and use nicht to negate verbs, adjectives, or specific phrases (Ich komme nicht / Das ist nicht richtig).",
+        "examples": [
+          {
+            "de": "Wann öffnet die Einwohnerkontrolle am Mittwoch?",
+            "en": "When does the residents' office open on Wednesday?",
+            "highlight": "Wann öffnet"
+          },
+          {
+            "de": "Haben Sie am Dienstag Zeit für einen Termin?",
+            "en": "Do you (polite) have time for an appointment on Tuesday?",
+            "highlight": "Haben Sie"
+          },
+          {
+            "de": "Ich habe leider kein Velo und fahre heute nicht nach Zürich.",
+            "en": "Unfortunately I don't have a bicycle and am not going to Zurich today.",
+            "highlight": "kein Velo / nicht"
+          }
+        ],
+        "examTrap": "Do not put 'nicht' in front of a noun with no article ('Ich habe nicht Zeit' -> 'keine Zeit'), and never write polite 'Sie' in lowercase ('sie' means 'she' or 'they', which loses points on KDE/fide letters)."
+      },
+      "quickCheck": [
+        {
+          "id": "m1-l3-qc1",
+          "type": "multiple-choice",
+          "skillTag": "questions-negation",
+          "prompt": "Which sentence uses the right negation before the noun 'Auto'?",
+          "choices": [
+            "Wir haben leider nicht Auto.",
+            "Wir haben leider kein Auto.",
+            "Wir haben leider keine Auto."
+          ],
+          "correctIndex": 1,
+          "explanation": "Use 'kein' (neuter: 'das Auto' → 'kein Auto') to negate a noun without 'the', not 'nicht'."
+        },
+        {
+          "id": "m1-l3-qc2",
+          "type": "true-false",
+          "skillTag": "questions-negation",
+          "prompt": "When writing an email to the teacher at Schule Zollikon, you should address her with 'du'.",
+          "correct": false,
+          "explanation": "Always use formal 'Sie' (capitalized) with teachers, doctors, landlords, and officials in Switzerland."
+        },
+        {
+          "id": "m1-l3-qc3",
+          "type": "multiple-choice",
+          "skillTag": "questions-negation",
+          "prompt": "Which Yes/No question puts the verb in the standard Position 1?",
+          "choices": [
+            "Haben Sie heute einen Termin?",
+            "Haben heute Sie einen Termin?",
+            "Sie heute haben einen Termin?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Standard Yes/No questions start with the conjugated verb in Position 1, followed directly by the subject ('Haben Sie...')."
+        }
+      ],
+      "activeDrill": [
+        {
+          "id": "m1-l3-ad1",
+          "type": "fill-blank",
+          "skillTag": "questions-negation",
+          "prompt": "Choose 'nicht' or 'kein/keine' to negate the adjective 'offen'.",
+          "sentenceTemplate": "Die Waschküche ist am Sonntag ___ offen.",
+          "mode": "bank",
+          "bank": ["nicht", "kein", "keine"],
+          "acceptedAnswers": ["nicht"],
+          "explanation": "'offen' is an adjective (not a noun), so negate it with 'nicht'."
+        },
+        {
+          "id": "m1-l3-ad2",
+          "type": "fill-blank",
+          "skillTag": "questions-negation",
+          "prompt": "Choose 'nicht' or 'kein/keine' before the noun 'Zeit'.",
+          "sentenceTemplate": "Entschuldigung, ich habe am Vormittag ___ Zeit.",
+          "mode": "bank",
+          "bank": ["nicht", "kein", "keine"],
+          "acceptedAnswers": ["keine"],
+          "explanation": "'die Zeit' is a feminine noun, so it is negated with 'keine Zeit'."
+        },
+        {
+          "id": "m1-l3-ad3",
+          "type": "fill-blank",
+          "skillTag": "questions-negation",
+          "prompt": "Type the polite pronoun 'you' to ask the doctor's receptionist a question (watch capitalization!).",
+          "sentenceTemplate": "Haben ___ am Donnerstag um 14:00 Uhr noch einen Termin frei?",
+          "mode": "type",
+          "acceptedAnswers": ["Sie"],
+          "caseSensitive": true,
+          "explanation": "Formal 'Sie' is always capitalized in German, even inside a question (lowercase 'sie' means 'she' or 'they')."
+        },
+        {
+          "id": "m1-l3-ad4",
+          "type": "word-order",
+          "skillTag": "questions-negation",
+          "prompt": "Build a polite W-question asking when someone is travelling to Zurich.",
+          "cue": "W-question: start with 'Wann'",
+          "tokens": ["nach Zürich", "fahren", "wann", "Sie"],
+          "acceptedOrders": [["wann", "fahren", "Sie", "nach Zürich"]],
+          "endPunctuation": "?",
+          "explanation": "In a W-question, the question word ('Wann') takes Position 1 and the conjugated verb ('fahren') stays in Position 2 before 'Sie'."
+        },
+        {
+          "id": "m1-l3-ad5",
+          "type": "word-order",
+          "skillTag": "questions-negation",
+          "prompt": "Put the words in order to ask a polite Yes/No question.",
+          "cue": "Yes/No question: put the verb in Position 1",
+          "tokens": ["ein bisschen Deutsch", "Sie", "schon", "sprechen"],
+          "acceptedOrders": [["sprechen", "Sie", "schon", "ein bisschen Deutsch"]],
+          "endPunctuation": "?",
+          "explanation": "Yes/No questions begin with the verb ('Sprechen') in Position 1, followed immediately by polite 'Sie'."
+        }
+      ],
+      "microTransfer": [
+        {
+          "id": "m1-l3-mt1",
+          "type": "fill-blank",
+          "skillTag": "questions-negation",
+          "prompt": "Tell the school secretary that your child no longer has a fever (negate the noun 'Fieber').",
+          "sentenceTemplate": "Unser Kind hat heute ___ Fieber mehr.",
+          "mode": "type",
+          "acceptedAnswers": ["kein"],
+          "explanation": "'das Fieber' is a neuter noun, so negate it with 'kein' ('kein Fieber mehr' = no longer has a fever)."
+        },
+        {
+          "id": "m1-l3-mt2",
+          "type": "word-order",
+          "skillTag": "questions-negation",
+          "prompt": "Ask the Arztpraxis politely if you need your health insurance card ('die Krankenkassenkarte').",
+          "cue": "Yes/No question: put the verb in Position 1",
+          "tokens": ["die Krankenkassenkarte", "brauche", "ich", "heute"],
+          "acceptedOrders": [
+            ["brauche", "ich", "heute", "die Krankenkassenkarte"],
+            ["brauche", "ich", "die Krankenkassenkarte", "heute"]
+          ],
+          "endPunctuation": "?",
+          "explanation": "Yes/No questions start with the conjugated verb ('Brauche'), followed immediately by the subject ('ich')."
+        }
+      ]
+    },
+    {
+      "id": "m1-l4",
+      "title": "Modal Verbs & Satzklammer",
+      "theory": {
+        "title": "Modal Verbs & the Sentence Bracket (Satzklammer)",
+        "summary": "Modal verbs express ability (können), obligation (müssen), permission (dürfen), polite wishes (möchten), and intention (wollen). In Position 2, singular forms shift their vowel and drop the -e ending for ich and er/sie/es: ich/er kann, muss, darf, möchte, will (while du adds -st: kannst, musst, darfst, möchtest, willst; wir/sie/Sie keep the infinitive). The main action verb moves untouched to the very end in the infinitive — creating a 'Satzklammer' (sentence bracket) around the middle.",
+        "examples": [
+          {
+            "de": "Am Sonntag darf man im Haus nicht waschen.",
+            "en": "On Sunday one is not allowed to do laundry in the building.",
+            "highlight": "darf ... waschen"
+          },
+          {
+            "de": "Ich muss meinen Sohn leider krank melden.",
+            "en": "Unfortunately I have to report my son sick.",
+            "highlight": "muss ... melden"
+          },
+          {
+            "de": "Möchten Sie den neuen Termin am Freitag nehmen?",
+            "en": "Would you like to take the new appointment on Friday?",
+            "highlight": "Möchten ... nehmen"
+          }
+        ],
+        "examTrap": "Never conjugate the second verb at the end ('Ich muss arbeite' -> 'Ich muss arbeiten'), and do not put the infinitive right after the modal verb ('Ich kann kommen morgen' -> 'Ich kann morgen kommen')."
+      },
+      "quickCheck": [
+        {
+          "id": "m1-l4-qc1",
+          "type": "multiple-choice",
+          "skillTag": "modal-verbs",
+          "prompt": "Which sentence follows the Swiss Hausordnung and uses the Satzklammer correctly?",
+          "choices": [
+            "Ab 22:00 Uhr müssen alle Mieter ruhig sein.",
+            "Ab 22:00 Uhr müssen alle Mieter sind ruhig.",
+            "Ab 22:00 Uhr alle Mieter müssen ruhig sein."
+          ],
+          "correctIndex": 0,
+          "explanation": "After 'Ab 22:00 Uhr', the conjugated modal 'müssen' stays in Position 2, and 'sein' stays in the infinitive at the very end."
+        },
+        {
+          "id": "m1-l4-qc2",
+          "type": "true-false",
+          "skillTag": "modal-verbs",
+          "prompt": "For 'ich' and 'er/sie/es', core modal verbs like 'können', 'müssen', and 'dürfen' take NO '-e' or '-t' ending ('ich kann', 'er muss').",
+          "correct": true,
+          "explanation": "Singular modal forms drop the ending in 1st and 3rd person: 'ich/er/sie/es kann, muss, darf, will' (only 'möchte' keeps '-e')."
+        },
+        {
+          "id": "m1-l4-qc3",
+          "type": "multiple-choice",
+          "skillTag": "modal-verbs",
+          "prompt": "Which modal verb fits best for a building rule ('You are not allowed to park bicycles here')?",
+          "choices": [
+            "Hier wollen Sie kein Velo abstellen.",
+            "Hier dürfen Sie kein Velo abstellen.",
+            "Hier müssen Sie kein Velo abstellen."
+          ],
+          "correctIndex": 1,
+          "explanation": "'dürfen' means 'to be allowed to' — 'Hier dürfen Sie kein Velo abstellen' means you may not park a bicycle here."
+        }
+      ],
+      "activeDrill": [
+        {
+          "id": "m1-l4-ad1",
+          "type": "fill-blank",
+          "skillTag": "modal-verbs",
+          "prompt": "Choose the correct form of 'müssen' for 'er'.",
+          "sentenceTemplate": "Mein Sohn ___ heute leider im Bett bleiben.",
+          "mode": "bank",
+          "bank": ["muss", "musst", "müssen", "müsst"],
+          "acceptedAnswers": ["muss"],
+          "explanation": "'Mein Sohn' (er) takes 'muss' without a '-t' ending, and 'bleiben' stays in the infinitive at the end."
+        },
+        {
+          "id": "m1-l4-ad2",
+          "type": "fill-blank",
+          "skillTag": "modal-verbs",
+          "prompt": "Complete the excuse with the infinitive of 'arbeiten' at the end of the bracket.",
+          "sentenceTemplate": "Am Donnerstag kann ich leider nicht kommen, ich muss im Büro ___.",
+          "mode": "type",
+          "acceptedAnswers": ["arbeiten"],
+          "explanation": "With a modal verb ('muss'), the second verb goes to the very end in its infinitive form: 'arbeiten'."
+        },
+        {
+          "id": "m1-l4-ad3",
+          "type": "word-order",
+          "skillTag": "modal-verbs",
+          "prompt": "Build a sentence about the Waschküche rules.",
+          "cue": "Start with 'Man'",
+          "tokens": ["waschen", "bis 21:00 Uhr", "man", "darf"],
+          "acceptedOrders": [["man", "darf", "bis 21:00 Uhr", "waschen"]],
+          "explanation": "The conjugated modal 'darf' takes Position 2 and the infinitive 'waschen' closes the Satzklammer at the end."
+        },
+        {
+          "id": "m1-l4-ad4",
+          "type": "fill-blank",
+          "skillTag": "modal-verbs",
+          "prompt": "Complete the polite request to the Arztpraxis.",
+          "sentenceTemplate": "Ich ___ meinen Termin auf Freitag verschieben.",
+          "mode": "bank",
+          "bank": ["möchte", "möchtest", "möchten", "darfst"],
+          "acceptedAnswers": ["möchte"],
+          "explanation": "For polite requests with 'ich', use 'möchte' ('Ich möchte ... verschieben' = I would like to reschedule)."
+        },
+        {
+          "id": "m1-l4-ad5",
+          "type": "word-order",
+          "skillTag": "modal-verbs",
+          "prompt": "Order the words to write a short excuse to the teacher.",
+          "cue": "Start with 'Heute'",
+          "tokens": ["nicht", "unsere Tochter", "heute", "kann", "kommen"],
+          "acceptedOrders": [["heute", "kann", "unsere Tochter", "nicht", "kommen"]],
+          "explanation": "'Heute' fills Position 1, 'kann' stays in Position 2, 'unsere Tochter' follows, and 'kommen' closes the sentence at the end."
+        }
+      ],
+      "microTransfer": [
+        {
+          "id": "m1-l4-mt1",
+          "type": "fill-blank",
+          "skillTag": "modal-verbs",
+          "prompt": "Type the polite modal verb ('möchten') to ask the building management for a new mailbox key.",
+          "sentenceTemplate": "Wir ___ bitte einen neuen Briefkastenschlüssel bestellen.",
+          "mode": "type",
+          "acceptedAnswers": ["möchten"],
+          "explanation": "'Wir möchten ... bestellen' is a polite way to make a request in a Swiss email."
+        },
+        {
+          "id": "m1-l4-mt2",
+          "type": "word-order",
+          "skillTag": "modal-verbs",
+          "prompt": "Write a polite question asking if you can come at 15:00.",
+          "cue": "Yes/No question: start with 'Kann'",
+          "tokens": ["kommen", "um 15:00 Uhr", "ich", "kann"],
+          "acceptedOrders": [["kann", "ich", "um 15:00 Uhr", "kommen"]],
+          "endPunctuation": "?",
+          "explanation": "In a Yes/No modal question, the modal verb ('Kann') opens the question in Position 1 and the infinitive ('kommen') stays at the very end."
+        }
+      ]
+    },
+    {
+      "id": "m1-l5",
+      "title": "Module 1 Check: Swiss Reading & First Message",
+      "passages": [
+        {
+          "id": "p-m1-l5-verwaltung",
+          "title": "Hausverwaltung Zollikon · Mitteilung an alle Mieterinnen und Mieter",
+          "format": "notice",
+          "body": "Sehr geehrte Mieterinnen und Mieter\n\nAm Dienstag, 12. Mai, reinigt eine Firma zwischen 08:00 und 12:00 Uhr die Tiefgarage und den Veloabstellraum.\nBitte räumen Sie am Dienstag vor 08:00 Uhr alle Velos und Kinderwagen aus dem Veloabstellraum (auch nicht in den Gang stellen). Sie können Ihr Velo an diesem Morgen draussen vor dem Haupteingang abstellen.\n\nAb Mittwoch ist die Garage wieder offen. Haben Sie Fragen? Sie erreichen den Hauswart, Herrn Steiner, von Montag bis Freitag telefonisch unter 044 555 12 30 oder per E-Mail an hauswart@zollikon-immo.ch.\n\nFreundliche Grüsse\nHausverwaltung Zollikon"
+        }
+      ],
+      "theory": {
+        "title": "Module 1 Recap: Your Four A1 Sentence Tools",
+        "summary": "You now have the complete skeleton for A2 reading and writing: (1) Keep the conjugated verb strictly in Position 2 after time or place phrases (Am Montag fahre ich...). (2) Watch present-tense endings, stem changes (fährt, nimmt, spricht), and send separable prefixes to the end (melde ... an). (3) Start Yes/No questions with the verb, capitalize polite Sie, and use kein before nouns vs. nicht for verbs/adjectives. (4) Put modal verbs in Position 2 and push the second verb as an infinitive to the end (Ich muss arbeiten).",
+        "examples": [
+          {
+            "de": "Am Donnerstag melde ich mein Kind krank.",
+            "en": "On Thursday I report my child sick.",
+            "highlight": "melde ich"
+          },
+          {
+            "de": "Können Sie mir bitte bis Freitag antworten?",
+            "en": "Can you (polite) please reply to me by Friday?",
+            "highlight": "Können Sie ... antworten"
+          },
+          {
+            "de": "Unser Sohn hat kein Fieber, aber er kann heute nicht kommen.",
+            "en": "Our son has no fever, but he cannot come today.",
+            "highlight": "kein Fieber / kann ... nicht kommen"
+          }
+        ],
+        "examTrap": "On the KDE/fide writing task, read every notice and bullet point carefully, never leave a modal verb without an infinitive at the end, and always check polite 'Sie' capitalization and Swiss 'ss'."
+      },
+      "quickCheck": [
+        {
+          "id": "m1-l5-qc1",
+          "type": "multiple-choice",
+          "skillTag": "verb-position-2",
+          "prompt": "Which sentence combines Position 2 and a separable verb correctly?",
+          "choices": [
+            "Am Morgen die Kinder kaufen im Laden ein.",
+            "Am Morgen kaufen die Kinder im Laden ein.",
+            "Am Morgen einkaufen die Kinder im Laden."
+          ],
+          "correctIndex": 1,
+          "explanation": "'Am Morgen' fills Position 1, the conjugated stem 'kaufen' holds Position 2, and the prefix 'ein' goes to the end."
+        },
+        {
+          "id": "m1-l5-qc2",
+          "type": "true-false",
+          "skillTag": "modal-verbs",
+          "prompt": "In the sentence 'Heute möchte ich nicht mit dem Bus fahren', both the word order and the modal bracket are correct.",
+          "correct": true,
+          "explanation": "'Heute' is Position 1, 'möchte' is Position 2, 'ich' is Position 3, and the infinitive 'fahren' closes the sentence."
+        }
+      ],
+      "activeDrill": [
+        {
+          "id": "m1-l5-ad1",
+          "type": "fill-blank",
+          "skillTag": "present-tense-separable",
+          "prompt": "Complete the sentence with the correct present-tense form of 'fahren'.",
+          "sentenceTemplate": "Mein Kollege ___ jeden Tag mit der S16 nach Zürich.",
+          "mode": "type",
+          "acceptedAnswers": ["fährt"],
+          "explanation": "'Mein Kollege' (er) triggers the stem change a → ä in 'fahren': 'fährt'."
+        },
+        {
+          "id": "m1-l5-ad2",
+          "type": "word-order",
+          "skillTag": "questions-negation",
+          "prompt": "Ask a polite W-question about how long someone has lived in Zollikon.",
+          "cue": "W-question: start with 'Seit wann'",
+          "tokens": ["wohnen", "in Zollikon", "Sie", "seit wann"],
+          "acceptedOrders": [["seit wann", "wohnen", "Sie", "in Zollikon"]],
+          "endPunctuation": "?",
+          "explanation": "'Seit wann' fills Position 1, followed immediately by the verb 'wohnen' in Position 2 and polite 'Sie'."
+        },
+        {
+          "id": "m1-l5-ad3",
+          "type": "true-false",
+          "skillTag": "swiss-reading-a1",
+          "passageId": "p-m1-l5-verwaltung",
+          "prompt": "Am Dienstagvormittag darf man sein Velo im Veloabstellraum stehen lassen.",
+          "hintEn": "On Tuesday morning, are you allowed to leave your bicycle inside the bicycle storage room ('Veloabstellraum')?",
+          "correct": false,
+          "explanation": "On Tuesday between 08:00 and 12:00, the room is being cleaned — tenants must clear bicycles out before 08:00 and park outside ('draussen vor dem Haupteingang')."
+        },
+        {
+          "id": "m1-l5-ad4",
+          "type": "multiple-choice",
+          "skillTag": "swiss-reading-a1",
+          "passageId": "p-m1-l5-verwaltung",
+          "prompt": "Wo können die Mieterinnen und Mieter am Dienstagmorgen ihr Velo abstellen?",
+          "hintEn": "Where can tenants park their bicycle on Tuesday morning?",
+          "choices": [
+            "In der Tiefgarage",
+            "Im Gang",
+            "Draussen vor dem Haupteingang"
+          ],
+          "correctIndex": 2,
+          "explanation": "The notice states: 'Sie können Ihr Velo an diesem Morgen draussen vor dem Haupteingang abstellen' (outside in front of the main entrance)."
+        },
+        {
+          "id": "m1-l5-ad5",
+          "type": "multiple-choice",
+          "skillTag": "swiss-reading-a1",
+          "passageId": "p-m1-l5-verwaltung",
+          "prompt": "Wann kann man den Hauswart Herrn Steiner telefonisch erreichen?",
+          "hintEn": "When can you reach the caretaker ('Hauswart') Herr Steiner by phone?",
+          "choices": [
+            "Von Montag bis Freitag",
+            "Nur am Dienstag",
+            "Auch am Sonntag"
+          ],
+          "correctIndex": 0,
+          "explanation": "You can reach Herr Steiner by phone from Monday to Friday ('von Montag bis Freitag')."
+        }
+      ],
+      "microTransfer": [
+        {
+          "id": "m1-l5-mt1",
+          "type": "writing-rubric",
+          "skillTag": "writing-message",
+          "scenario": "Ihr Kind ist heute krank und hat Fieber. Schreiben Sie eine kurze E-Mail an die Lehrerin (Frau Meier) an der Schule Zollikon. Benutzen Sie mindestens ein Modalverb (z. B. können oder müssen).",
+          "scenarioHintEn": "Your child is sick today and has a fever. Write a short email to the teacher (Frau Meier) at Schule Zollikon. Use at least one modal verb (e.g., können or müssen).",
+          "bulletPoints": [
+            "Warum Ihr Kind heute nicht kommt",
+            "Wie lange Ihr Kind wahrscheinlich zu Hause bleibt",
+            "Bitte um die Hausaufgaben per E-Mail"
+          ],
+          "bulletHintsEn": [
+            "Why your child is not coming today",
+            "How long your child will probably stay at home",
+            "Ask for the homework by email"
+          ],
+          "targetWords": {
+            "min": 30,
+            "max": 40
+          },
+          "paperTip": true,
+          "modelAnswer": "Grüezi Frau Meier\n\nMein Sohn Leo hat Fieber und kann heute nicht in die Schule kommen. Er muss bis Mittwoch zu Hause bleiben. Können Sie mir bitte die Hausaufgaben per E-Mail schicken?\n\nFreundliche Grüsse\nSamira Keller",
+          "checklist": [
+            {
+              "id": "bullets",
+              "label": "All 3 bullet points covered (reason, how long at home, request for homework)"
+            },
+            {
+              "id": "greeting",
+              "label": "Polite Swiss greeting and sign-off (e.g., Grüezi Frau Meier / Freundliche Grüsse)"
+            },
+            {
+              "id": "verbPos",
+              "label": "Conjugated verb in Position 2 (or Position 1 in questions) and modal infinitive at the end"
+            },
+            {
+              "id": "spelling",
+              "label": "Clear spelling including Swiss ss (Grüsse) and capitalized nouns/Sie"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
