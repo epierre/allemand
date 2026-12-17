@@ -414,15 +414,18 @@ function renderFeedbackBanner({ step, item, enableRetry, isRetryRound, onContinu
         result.explanation ? el("p", { className: "feedback-banner__body" }, result.explanation) : null
       );
     } else {
-      // Keep the exact answer hidden before the 2-miss reveal guard so the retry round tests recall.
+      // Keep expectedDisplay and explanation hidden before the 2-miss reveal guard so the retry round tests recall.
       titleText = isRetryRound
         ? "Not quite — one more try coming up"
         : "Not quite — queued for Retry Round";
+      const recallNudge = isRetryRound
+        ? 'Check "Review Rule" above if needed — you have one more try before the answer is revealed.'
+        : 'You will see this item again in the Retry Round. Check "Review Rule" above if you want a refresher.';
       detailNode = el(
         "div",
         { className: "stack-sm" },
         item?.cue ? el("p", { className: "feedback-banner__body" }, el("strong", null, "Rule cue: "), item.cue) : null,
-        result.explanation ? el("p", { className: "feedback-banner__body" }, result.explanation) : null
+        el("p", { className: "feedback-banner__body" }, recallNudge)
       );
     }
   }

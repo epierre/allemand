@@ -70,13 +70,21 @@ function renderMistakeFeedbackBanner({ step, item, isRetryRound, onContinue }) {
     titleText = isRetryRound
       ? "Not quite — one more try coming up"
       : "Not quite — queued for Retry Round";
+    const hasHint = typeof item?.hintEn === "string" && item.hintEn.trim().length > 0;
+    const recallNudge = isRetryRound
+      ? hasHint
+        ? 'Check "Show English hint" if needed — one more try before the answer is revealed.'
+        : "Take another look — one more try in the Retry Round before the answer is revealed."
+      : hasHint
+        ? 'You will retry this at the end of the round. Check "Show English hint" if needed.'
+        : "You will see this item again in the Retry Round at the end of this session.";
     detailNode = el(
       "div",
       { className: "stack-sm" },
       item?.cue
         ? el("p", { className: "feedback-banner__body" }, el("strong", null, "Rule cue: "), item.cue)
         : null,
-      result.explanation ? el("p", { className: "feedback-banner__body" }, result.explanation) : null
+      el("p", { className: "feedback-banner__body" }, recallNudge)
     );
   }
 
