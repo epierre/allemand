@@ -1,0 +1,8 @@
+{
+  "name": "allemand-b1-kde-a2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
