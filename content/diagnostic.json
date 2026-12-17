@@ -1,0 +1,274 @@
+{
+  "id": "day-0-diagnostic",
+  "title": "Day-0 Diagnostic (A1 → A2)",
+  "description": "18 quick questions and 1 short message to map your current strengths and starting priorities for Module 1.",
+  "passages": [
+    {
+      "id": "p-diag-haus",
+      "title": "Hausordnung · Waschküche (Zollikon)",
+      "format": "notice",
+      "body": "Waschküche im Untergeschoss\nMontag bis Samstag: 07:00 – 21:00 Uhr\nSonntag und Feiertage: Waschen verboten.\nBitte tragen Sie Ihren Namen in den Waschplan ein.\nNach dem Waschen: Maschine abwischen und Flusensieb reinigen."
+    },
+    {
+      "id": "p-diag-gemeinde",
+      "title": "Gemeinde Zollikon · Information für Neuzuzüger",
+      "format": "notice",
+      "body": "Einwohnerkontrolle Zollikon (Dorfstrasse 55)\nSind Sie neu nach Zollikon gezogen? Bitte melden Sie sich innerhalb von 14 Tagen ab Ihrem Zügeltermin persönlich am Schalter an. Bringen Sie Ihren Pass oder Ausweis sowie den Mietvertrag mit.\n\nÖffnungszeiten:\nMontag, Dienstag, Donnerstag: 08:00 – 11:30 und 14:00 – 17:00 Uhr\nMittwoch: 08:00 – 11:30 und 14:00 – 18:30 Uhr\nFreitag: 08:00 – 16:00 Uhr\n\nAnreise: ZVV-Bus 910 bis Haltestelle «Gemeindehaus». Velo-Abstellplätze gibt es direkt vor dem Eingang."
+    }
+  ],
+  "items": [
+    {
+      "id": "diag-01",
+      "type": "word-order",
+      "skillTag": "verb-position-2",
+      "prompt": "Arrange the words into a correct German sentence.",
+      "cue": "Start with 'Am Montag'",
+      "tokens": ["nach Zollikon", "ich", "am Montag", "fahre"],
+      "acceptedOrders": [["am Montag", "fahre", "ich", "nach Zollikon"]],
+      "explanation": "After a time phrase in Position 1 ('Am Montag'), the conjugated verb ('fahre') stays in Position 2."
+    },
+    {
+      "id": "diag-02",
+      "type": "multiple-choice",
+      "skillTag": "verb-position-2",
+      "prompt": "Which sentence puts the verb in the correct Position 2 after a time expression?",
+      "choices": [
+        "Jeden Morgen ich trinke einen Kaffee.",
+        "Jeden Morgen trinke ich einen Kaffee.",
+        "Ich jeden Morgen trinke einen Kaffee."
+      ],
+      "correctIndex": 1,
+      "explanation": "When a time phrase comes first, the conjugated verb stays in Position 2 and the subject moves right after it."
+    },
+    {
+      "id": "diag-03",
+      "type": "fill-blank",
+      "skillTag": "present-tense-separable",
+      "prompt": "Complete the sentence with the correct present-tense form of 'fahren'.",
+      "sentenceTemplate": "Die S16 ___ um 08:12 Uhr nach Zürich HB.",
+      "mode": "bank",
+      "bank": ["fahre", "fährt", "fahren"],
+      "acceptedAnswers": ["fährt"],
+      "explanation": "'Die S16' is singular (sie), and 'fahren' changes its stem vowel a → ä: 'fährt'."
+    },
+    {
+      "id": "diag-04",
+      "type": "word-order",
+      "skillTag": "present-tense-separable",
+      "prompt": "Arrange the words using the separable verb 'abfahren' (to depart).",
+      "cue": "Start with 'Der Bus'",
+      "tokens": ["fährt", "ab", "der Bus", "um 08:15 Uhr"],
+      "acceptedOrders": [["der Bus", "fährt", "um 08:15 Uhr", "ab"]],
+      "explanation": "With separable verbs in main clauses, the conjugated stem stays in Position 2 and the prefix ('ab') goes to the very end."
+    },
+    {
+      "id": "diag-05",
+      "type": "fill-blank",
+      "skillTag": "questions-negation",
+      "prompt": "Choose the correct negation word before the noun 'Zeit'.",
+      "sentenceTemplate": "Tut mir leid, ich habe heute leider ___ Zeit.",
+      "mode": "bank",
+      "bank": ["nicht", "keine", "kein"],
+      "acceptedAnswers": ["keine"],
+      "explanation": "Use 'kein/keine' to negate nouns ('die Zeit' → 'keine Zeit'), not 'nicht'."
+    },
+    {
+      "id": "diag-06",
+      "type": "word-order",
+      "skillTag": "questions-negation",
+      "prompt": "Put the words in order to ask a polite Yes/No question.",
+      "cue": "Yes/No question: put the conjugated verb first",
+      "tokens": ["in Zollikon", "Sie", "schon lange", "wohnen"],
+      "acceptedOrders": [
+        ["wohnen", "Sie", "schon lange", "in Zollikon"],
+        ["wohnen", "Sie", "in Zollikon", "schon lange"]
+      ],
+      "endPunctuation": "?",
+      "explanation": "Yes/No questions start with the conjugated verb in Position 1, followed by polite 'Sie'."
+    },
+    {
+      "id": "diag-07",
+      "type": "word-order",
+      "skillTag": "modal-verbs",
+      "prompt": "Arrange the words into a sentence with the modal verb 'müssen'.",
+      "cue": "Start with 'Wir'",
+      "tokens": ["abschliessen", "wir", "das Velo", "müssen"],
+      "acceptedOrders": [["wir", "müssen", "das Velo", "abschliessen"]],
+      "explanation": "The conjugated modal verb ('müssen') goes in Position 2 and the main verb stays in the infinitive at the end."
+    },
+    {
+      "id": "diag-08",
+      "type": "fill-blank",
+      "skillTag": "modal-verbs",
+      "prompt": "Type the correct present-tense form of 'können' for 'ich'.",
+      "sentenceTemplate": "Es tut mir leid, ich ___ heute nicht kommen.",
+      "mode": "type",
+      "acceptedAnswers": ["kann"],
+      "explanation": "Modal verbs change their stem in the singular and have no -e ending for 'ich': 'ich kann'."
+    },
+    {
+      "id": "diag-09",
+      "type": "multiple-choice",
+      "skillTag": "perfekt",
+      "prompt": "Choose the correct Perfekt (past tense) sentence for travel from A to B.",
+      "choices": [
+        "Gestern bin ich nach Bern gefahren.",
+        "Gestern habe ich nach Bern gefahren.",
+        "Gestern bin ich nach Bern fahren."
+      ],
+      "correctIndex": 0,
+      "explanation": "Verbs of movement from A to B like 'fahren' form the Perfekt with 'sein' + past participle ('gefahren')."
+    },
+    {
+      "id": "diag-10",
+      "type": "fill-blank",
+      "skillTag": "perfekt",
+      "prompt": "Complete the Perfekt sentence with the correct past participle of 'einkaufen'.",
+      "sentenceTemplate": "Am Samstag habe ich im Coop ___.",
+      "mode": "bank",
+      "bank": ["eingekauft", "einkaufen", "gekauft ein"],
+      "acceptedAnswers": ["eingekauft"],
+      "explanation": "Separable verbs place '-ge-' between the prefix and the stem: 'einkaufen' → 'eingekauft'."
+    },
+    {
+      "id": "diag-11",
+      "type": "multiple-choice",
+      "skillTag": "subordinate-clauses",
+      "prompt": "Which sentence has the correct word order after 'weil'?",
+      "choices": [
+        "Ich nehme den Bus, weil es heute stark regnet.",
+        "Ich nehme den Bus, weil heute es regnet stark.",
+        "Ich nehme den Bus, weil es regnet heute stark."
+      ],
+      "correctIndex": 0,
+      "explanation": "'weil' introduces a subordinate clause, pushing the conjugated verb ('regnet') to the very end."
+    },
+    {
+      "id": "diag-12",
+      "type": "fill-blank",
+      "skillTag": "cases-prepositions",
+      "prompt": "Complete the sentence with the correct Dativ article after 'mit'.",
+      "sentenceTemplate": "Am Morgen fahre ich oft mit ___ Bus ins Zentrum.",
+      "mode": "bank",
+      "bank": ["dem", "den", "der"],
+      "acceptedAnswers": ["dem"],
+      "explanation": "The preposition 'mit' always takes Dativ; masculine 'der Bus' becomes 'mit dem Bus'."
+    },
+    {
+      "id": "diag-13",
+      "type": "true-false",
+      "skillTag": "swiss-reading-a1",
+      "passageId": "p-diag-haus",
+      "prompt": "Am Sonntag darf man in der Waschküche waschen.",
+      "hintEn": "Are you allowed to do laundry in the laundry room on Sunday?",
+      "correct": false,
+      "explanation": "The notice says 'Sonntag und Feiertage: Waschen verboten' (washing is forbidden on Sundays and holidays)."
+    },
+    {
+      "id": "diag-14",
+      "type": "multiple-choice",
+      "skillTag": "swiss-reading-a1",
+      "passageId": "p-diag-haus",
+      "prompt": "Bis wie viel Uhr kann man von Montag bis Samstag waschen?",
+      "hintEn": "Until what time can you wash from Monday to Saturday?",
+      "choices": [
+        "Bis 19:00 Uhr",
+        "Bis 21:00 Uhr",
+        "Bis 22:00 Uhr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opening hours from Monday to Saturday are 07:00 to 21:00."
+    },
+    {
+      "id": "diag-15",
+      "type": "true-false",
+      "skillTag": "swiss-reading-a1",
+      "passageId": "p-diag-haus",
+      "prompt": "Nach dem Waschen muss man das Flusensieb putzen.",
+      "hintEn": "After washing, do you have to clean the lint filter ('Flusensieb')?",
+      "correct": true,
+      "explanation": "'reinigen' means to clean — the notice asks residents to clean the lint filter ('Flusensieb') after washing."
+    },
+    {
+      "id": "diag-16",
+      "type": "multiple-choice",
+      "skillTag": "swiss-reading-a2",
+      "passageId": "p-diag-gemeinde",
+      "prompt": "Wann muss man sich nach dem Zügeltermin in Zollikon anmelden?",
+      "hintEn": "When must you register in Zollikon after your moving date ('Zügeltermin')? ('innerhalb von' = within)",
+      "choices": [
+        "Innerhalb von 7 Tagen",
+        "Innerhalb von 14 Tagen",
+        "Erst nach einem Monat"
+      ],
+      "correctIndex": 1,
+      "explanation": "The notice states you must register in person within 14 days ('innerhalb von 14 Tagen') of your moving date."
+    },
+    {
+      "id": "diag-17",
+      "type": "multiple-choice",
+      "skillTag": "swiss-reading-a2",
+      "passageId": "p-diag-gemeinde",
+      "prompt": "Was muss man für die Anmeldung sicher mitbringen?",
+      "hintEn": "What must you definitely bring along for registration?",
+      "choices": [
+        "Nur ein Foto",
+        "Den Ausweis und den Mietvertrag",
+        "Eine Telefonrechnung"
+      ],
+      "correctIndex": 1,
+      "explanation": "You need to bring your passport or ID ('Pass oder Ausweis') and your rental contract ('Mietvertrag')."
+    },
+    {
+      "id": "diag-18",
+      "type": "true-false",
+      "skillTag": "swiss-reading-a2",
+      "passageId": "p-diag-gemeinde",
+      "prompt": "Am Mittwoch ist der Schalter am Abend länger als am Montag geöffnet.",
+      "hintEn": "Is the counter open later in the evening on Wednesday than on Monday?",
+      "correct": true,
+      "explanation": "On Wednesday it stays open until 18:30, compared with 17:00 on Monday."
+    }
+  ],
+  "writingTask": {
+    "id": "diag-writing",
+    "type": "writing-rubric",
+    "skillTag": "writing-message",
+    "scenario": "Sie haben am Donnerstag um 10:00 Uhr einen Termin bei der Arztpraxis Zollikon, aber Sie müssen arbeiten. Schreiben Sie eine kurze E-Mail an die Praxis (Frau Keller).",
+    "scenarioHintEn": "You have an appointment at Arztpraxis Zollikon on Thursday at 10:00, but you have to work. Write a short email to the practice (Frau Keller).",
+    "bulletPoints": [
+      "Warum Sie nicht kommen können",
+      "Wunsch nach einem neuen Termin (Tag und Zeit nennen)",
+      "Bitte um Rückruf oder Bestätigung"
+    ],
+    "bulletHintsEn": [
+      "Why you cannot come",
+      "Request for a new appointment (name a day and time)",
+      "Ask for a callback or confirmation"
+    ],
+    "targetWords": {
+      "min": 25,
+      "max": 40
+    },
+    "paperTip": false,
+    "modelAnswer": "Grüezi Frau Keller\n\nIch habe am Donnerstag um 10:00 Uhr einen Termin, aber ich muss arbeiten. Kann ich am Freitag um 15:00 Uhr kommen? Bitte schreiben Sie mir kurz oder rufen Sie mich an.\n\nFreundliche Grüsse\nAlex Meier",
+    "checklist": [
+      {
+        "id": "bullets",
+        "label": "All 3 bullet points covered (reason, new day/time, ask for reply or callback)"
+      },
+      {
+        "id": "greeting",
+        "label": "Polite Swiss greeting and sign-off (e.g., Grüezi Frau Keller / Freundliche Grüsse)"
+      },
+      {
+        "id": "verbPos",
+        "label": "Conjugated verbs in Position 2 (statements) and Position 1 (questions/requests)"
+      },
+      {
+        "id": "spelling",
+        "label": "Clear spelling including Swiss ss and capitalized nouns/Sie"
+      }
+    ]
+  }
+}

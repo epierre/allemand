@@ -1,0 +1,136 @@
+{
+  "buckets": {
+    "a1-core": {
+      "label": "A1 Sentence Core"
+    },
+    "a2-bridge": {
+      "label": "A1→A2 Bridge"
+    },
+    "swiss-reading": {
+      "label": "Swiss Reading"
+    }
+  },
+  "skillTags": {
+    "verb-position-2": {
+      "label": "Verb in Position 2",
+      "bucket": "a1-core",
+      "recommendedLessonId": "m1-l1",
+      "pass2Module": null
+    },
+    "present-tense-separable": {
+      "label": "Present Tense & Separable Verbs",
+      "bucket": "a1-core",
+      "recommendedLessonId": "m1-l2",
+      "pass2Module": null
+    },
+    "questions-negation": {
+      "label": "Questions, Sie vs. du & Negation",
+      "bucket": "a1-core",
+      "recommendedLessonId": "m1-l3",
+      "pass2Module": null
+    },
+    "modal-verbs": {
+      "label": "Modal Verbs & Satzklammer",
+      "bucket": "a2-bridge",
+      "recommendedLessonId": "m1-l4",
+      "pass2Module": null
+    },
+    "perfekt": {
+      "label": "Perfekt (Past Tense)",
+      "bucket": "a2-bridge",
+      "recommendedLessonId": null,
+      "pass2Module": "module-02"
+    },
+    "subordinate-clauses": {
+      "label": "Subordinate Clauses (weil, dass, wenn)",
+      "bucket": "a2-bridge",
+      "recommendedLessonId": null,
+      "pass2Module": "module-02"
+    },
+    "cases-prepositions": {
+      "label": "Cases & Prepositions",
+      "bucket": "a2-bridge",
+      "recommendedLessonId": null,
+      "pass2Module": "module-03"
+    },
+    "swiss-reading-a1": {
+      "label": "Swiss Reading (A1)",
+      "bucket": "swiss-reading",
+      "recommendedLessonId": "m1-l5",
+      "pass2Module": "module-04"
+    },
+    "swiss-reading-a2": {
+      "label": "Swiss Reading (A2)",
+      "bucket": "swiss-reading",
+      "recommendedLessonId": null,
+      "pass2Module": "module-04"
+    },
+    "writing-message": {
+      "label": "A2 Short Message",
+      "bucket": null,
+      "recommendedLessonId": "m1-l5",
+      "pass2Module": "module-05"
+    }
+  },
+  "modules": [
+    {
+      "id": "module-01",
+      "title": "Module 1 — Sentence Skeleton (A1 Repair)",
+      "description": "Build reliable German word order, present-tense and separable verbs, questions, negation, modal verbs, and your first short Swiss message.",
+      "status": "active",
+      "dataPath": "content/module-01.json",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "Verb in Position 2 (Verbzweitstellung)"
+        },
+        {
+          "id": "m1-l2",
+          "title": "Present Tense & Separable Verbs"
+        },
+        {
+          "id": "m1-l3",
+          "title": "Questions, Sie vs. du & nicht vs. kein"
+        },
+        {
+          "id": "m1-l4",
+          "title": "Modal Verbs & Satzklammer"
+        },
+        {
+          "id": "m1-l5",
+          "title": "Module 1 Check: Swiss Reading & First Message"
+        }
+      ]
+    },
+    {
+      "id": "module-02",
+      "title": "Module 2 — Past & Connectors (A2 Unlock)",
+      "description": "Perfekt (haben/sein), war/hatte, coordinating connectors (und, aber, denn), and subordinating connectors (weil, dass, wenn verb-final).",
+      "status": "upcoming"
+    },
+    {
+      "id": "module-03",
+      "title": "Module 3 — Cases & Prepositions",
+      "description": "der/die/das gender signals, Akkusativ vs. Dativ (mit, bei, zu, nach, in/an/auf), time prepositions (am/im/um), and polite Sie/Ihnen.",
+      "status": "upcoming"
+    },
+    {
+      "id": "module-04",
+      "title": "Module 4 — Swiss Reading Strategies (KDE/fide Lesen)",
+      "description": "Selective scanning across Swiss notices, ZVV/SBB schedules, classifieds, and formal emails while handling unfamiliar Swiss words.",
+      "status": "upcoming"
+    },
+    {
+      "id": "module-05",
+      "title": "Module 5 — A2 Writing Formula (KDE/fide Schreiben)",
+      "description": "3–4 bullet-point message templates, polite Sie openings and closings, Swiss ss, and handwritten-first practice across absences, appointments, invitations, and complaints.",
+      "status": "upcoming"
+    },
+    {
+      "id": "module-06",
+      "title": "Module 6 — Exam Readiness",
+      "description": "Swiss vocabulary and exam traps, dynamic Mistake Clinic, realistic KDE & fide timed written simulations, and a parallel Diagnostic Retake.",
+      "status": "upcoming"
+    }
+  ]
+}
